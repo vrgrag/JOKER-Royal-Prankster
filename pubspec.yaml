@@ -1,0 +1,44 @@
+name: royal_prankster
+description: "Royal Prankster - a royal puzzle sliding-block game."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.3.3
+  webview_flutter: ^4.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+  adaptive_icon_background: "#1B0033"
+  adaptive_icon_foreground: "assets/icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon.png
+    - assets/Logo.png
+    - assets/Logo.webp
+    - assets/cartoon_jester.webp
+    - assets/grid_board_dark.webp
+    - assets/main_bg_horizontal.webp
+    - assets/main_bg_vertical.webp
+    - assets/puzzle_game_background.jpg
+    - assets/wooden_game_block.webp
+    - assets/Ice_block.webp
+    - assets/Magnet_game_block.webp
+    - assets/Special_game_block.webp
