@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Partners routinely ship push URLs and OAuth redirect chains over HTTP
+    (afsub.com, tracking gateways, etc.). If cleartextTrafficPermitted is
+    false in the base-config, every cold-start push tap silently fails
+    with ERR_CLEARTEXT_NOT_PERMITTED — see gray_part_pitfalls.md §17.
+    A base of "true" mirrors what Chrome on Android does by default.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system"/>
+        </trust-anchors>
+    </base-config>
+</network-security-config>
